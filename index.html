@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
-  <title>Masgar Garment · Premium Fashion & Uniforms</title>
-  <meta name="description" content="Masgar Garment — Ethiopian quality tailoring, uniforms, and ready-to-wear fashion. Contact +251941977777">
+  <title>Masgar Garment · Premium Fashion & Work Uniforms</title>
+  <meta name="description" content="Masgar Garment — Ethiopian quality tailoring, corporate uniforms, workwear, and safety gear. Contact +251941977777">
   
   <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,13 +26,13 @@
       line-height: 1.5;
     }
 
-    h1, h2, h3 {
+    h1, h2, h3, h4 {
       font-family: 'Playfair Display', serif;
       font-weight: 600;
     }
 
     .container {
-      max-width: 1280px;
+      max-width: 1400px;
       margin: 0 auto;
       padding: 0 24px;
     }
@@ -45,6 +45,11 @@
       padding: 20px 0;
       border-bottom: 1px solid rgba(0,0,0,0.05);
       flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      background: rgba(250,250,250,0.95);
+      backdrop-filter: blur(10px);
+      z-index: 100;
     }
 
     .logo {
@@ -89,7 +94,7 @@
     .contact-chip {
       background: #1e1e1e;
       color: white !important;
-      padding: 10px 20px;
+      padding: 12px 24px;
       border-radius: 40px;
       font-weight: 600;
       display: flex;
@@ -99,7 +104,8 @@
       text-decoration: none;
     }
     .contact-chip:hover {
-      background: #2e2e2e;
+      background: #b77f4b;
+      transform: scale(1.05);
     }
 
     /* Page Sections */
@@ -127,16 +133,16 @@
 
     .hero-badge {
       display: inline-block;
-      background: #efe6dd;
+      background: linear-gradient(135deg, #efe6dd, #f5ede5);
       color: #5a3e2b;
-      padding: 6px 16px;
+      padding: 8px 20px;
       border-radius: 30px;
       font-weight: 600;
       margin-bottom: 24px;
     }
 
     .hero h1 {
-      font-size: 3.5rem;
+      font-size: 3.8rem;
       line-height: 1.2;
       margin-bottom: 24px;
     }
@@ -165,18 +171,19 @@
       align-items: center;
       gap: 10px;
       box-shadow: 0 8px 18px rgba(183, 127, 75, 0.2);
-      transition: all 0.2s;
+      transition: all 0.3s;
       border: none;
       cursor: pointer;
     }
     .btn-primary:hover {
       background: #9c6a3e;
-      transform: translateY(-2px);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 25px rgba(183, 127, 75, 0.3);
     }
 
     .btn-outline {
       background: transparent;
-      border: 1.5px solid #1e1e1e;
+      border: 2px solid #1e1e1e;
       color: #1e1e1e;
       padding: 15px 32px;
       border-radius: 60px;
@@ -185,12 +192,13 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      transition: 0.2s;
+      transition: 0.3s;
       cursor: pointer;
     }
     .btn-outline:hover {
       background: #1e1e1e;
       color: white;
+      transform: translateY(-3px);
     }
 
     .hero-image {
@@ -208,8 +216,19 @@
 
     /* Section Titles */
     .section-title {
-      font-size: 2.6rem;
+      font-size: 2.8rem;
       margin-bottom: 16px;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60%;
+      height: 3px;
+      background: #b77f4b;
     }
     .section-sub {
       color: #5f5f5f;
@@ -217,62 +236,33 @@
       font-size: 1.2rem;
     }
 
-    /* Collection Grid */
-    .collection-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 30px;
-      margin: 30px 0 60px;
+    /* Category Tabs for Uniforms */
+    .uniform-categories {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 30px 0;
     }
-
-    .collection-card {
+    .category-btn {
+      padding: 12px 24px;
       background: white;
-      border-radius: 30px;
-      overflow: hidden;
-      box-shadow: 0 12px 28px rgba(0,0,0,0.04);
-      transition: all 0.25s;
+      border: 1px solid #ddd;
+      border-radius: 40px;
+      cursor: pointer;
+      transition: all 0.3s;
+      font-weight: 500;
     }
-    .collection-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 24px 38px rgba(0,0,0,0.08);
-    }
-
-    .card-img {
-      height: 280px;
-      background-color: #e4d9cf;
-    }
-    .card-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .card-content {
-      padding: 28px 24px 30px;
-    }
-    .card-content h3 {
-      font-size: 1.8rem;
-      margin-bottom: 10px;
-    }
-    .card-content p {
-      color: #4b4b4b;
-      margin-bottom: 20px;
-    }
-
-    .tag {
-      display: inline-block;
-      background: #f2ebe4;
-      padding: 6px 14px;
-      border-radius: 30px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: #6e4f33;
+    .category-btn:hover,
+    .category-btn.active {
+      background: #b77f4b;
+      color: white;
+      border-color: #b77f4b;
     }
 
     /* Uniforms Grid */
     .uniforms-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
       gap: 25px;
       margin: 40px 0 60px;
     }
@@ -282,20 +272,40 @@
       border-radius: 20px;
       overflow: hidden;
       box-shadow: 0 8px 20px rgba(0,0,0,0.05);
-      transition: transform 0.2s;
+      transition: all 0.3s;
+      border: 1px solid rgba(0,0,0,0.05);
     }
     .uniform-card:hover {
-      transform: translateY(-5px);
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
     }
 
     .uniform-img {
-      height: 220px;
+      height: 240px;
       background: #d4c4b5;
+      position: relative;
+      overflow: hidden;
     }
     .uniform-img img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      transition: transform 0.3s;
+    }
+    .uniform-card:hover .uniform-img img {
+      transform: scale(1.05);
+    }
+
+    .category-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #b77f4b;
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
     }
 
     .uniform-info {
@@ -304,40 +314,71 @@
     .uniform-info h4 {
       font-size: 1.3rem;
       margin-bottom: 8px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
     }
     .uniform-info p {
       color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+    .features {
+      display: flex;
+      gap: 15px;
+      margin: 15px 0;
+      font-size: 0.85rem;
+    }
+    .features span {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .features i {
+      color: #b77f4b;
       font-size: 0.9rem;
     }
     .price {
       color: #b77f4b;
       font-weight: 700;
       margin-top: 12px;
-      font-size: 1.1rem;
+      font-size: 1.2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .order-btn {
+      background: #1e1e1e;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: 0.2s;
+      border: none;
+    }
+    .order-btn:hover {
+      background: #b77f4b;
     }
 
-    /* Tailoring Page */
-    .tailoring-services {
+    /* Stats Section */
+    .stats-section {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 30px;
-      margin: 40px 0;
+      margin: 60px 0;
+      text-align: center;
     }
-
-    .service-item {
-      background: white;
+    .stat-item {
       padding: 30px;
+      background: white;
       border-radius: 20px;
       box-shadow: 0 5px 20px rgba(0,0,0,0.03);
     }
-    .service-item i {
-      font-size: 2.5rem;
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 700;
       color: #b77f4b;
-      margin-bottom: 20px;
-    }
-    .service-item h3 {
-      font-size: 1.5rem;
-      margin-bottom: 15px;
+      margin-bottom: 10px;
     }
 
     /* Contact Page */
@@ -349,7 +390,7 @@
     }
 
     .contact-info {
-      background: #1e1e1e;
+      background: linear-gradient(135deg, #1e1e1e, #2a2a2a);
       color: white;
       padding: 40px;
       border-radius: 30px;
@@ -371,7 +412,8 @@
     }
 
     .contact-form input,
-    .contact-form textarea {
+    .contact-form textarea,
+    .contact-form select {
       width: 100%;
       padding: 15px;
       margin-bottom: 20px;
@@ -388,6 +430,10 @@
       border-radius: 10px;
       font-weight: 700;
       cursor: pointer;
+      transition: 0.3s;
+    }
+    .contact-form button:hover {
+      background: #9c6a3e;
     }
 
     /* Footer */
@@ -409,6 +455,10 @@
       text-decoration: none;
       font-weight: 500;
       cursor: pointer;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover {
+      color: #b77f4b;
     }
     .footer-dev {
       margin-top: 28px;
@@ -419,31 +469,11 @@
       font-weight: 700;
       text-decoration: none;
     }
-
-    /* Responsive */
-    @media (max-width: 900px) {
-      .hero {
-        grid-template-columns: 1fr;
-      }
-      .navbar {
-        flex-direction: column;
-        gap: 18px;
-      }
-      .nav-links {
-        gap: 24px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-      .collection-grid,
-      .uniforms-grid {
-        grid-template-columns: 1fr;
-      }
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
+    .footer-dev a:hover {
+      text-decoration: underline;
     }
 
-    /* WhatsApp Button */
+    /* WhatsApp Float */
     .whatsapp-float {
       position: fixed;
       bottom: 30px;
@@ -458,11 +488,49 @@
       justify-content: center;
       font-size: 30px;
       box-shadow: 0 5px 20px rgba(37, 211, 102, 0.3);
-      transition: 0.2s;
+      transition: 0.3s;
       z-index: 1000;
+      animation: pulse 2s infinite;
     }
     .whatsapp-float:hover {
-      transform: scale(1.1);
+      transform: scale(1.15);
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+      70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .navbar {
+        flex-direction: column;
+        gap: 18px;
+      }
+      .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .stats-section {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .section-title {
+        font-size: 2.2rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .stats-section {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
@@ -488,169 +556,379 @@
   <div id="home" class="page active">
     <div class="hero">
       <div class="hero-content">
-        <span class="hero-badge"><i class="fas fa-scissors"></i> Ethiopian craftsmanship since 2012</span>
-        <h1>Style that speaks<br> tradition & elegance</h1>
+        <span class="hero-badge"><i class="fas fa-scissors"></i> Premium Ethiopian Tailoring Since 2012</span>
+        <h1>Crafting Excellence<br>in Every Stitch</h1>
         <p class="hero-desc">
-          Bespoke tailoring, premium uniforms, and ready-to-wear collections. 
-          Masgar Garment brings you refined fashion with a modern twist.
+          From corporate uniforms to safety workwear, Masgar Garment delivers quality, durability, and style for every profession.
         </p>
         <div class="btn-group">
-          <button class="btn-primary" onclick="switchPage('contact')">
-            <i class="fas fa-phone"></i> Contact Us
+          <button class="btn-primary" onclick="switchPage('uniforms')">
+            <i class="fas fa-tshirt"></i> Explore Uniforms
           </button>
-          <button class="btn-outline" onclick="switchPage('uniforms')">
-            <i class="fas fa-tshirt"></i> View Uniforms
+          <button class="btn-outline" onclick="switchPage('contact')">
+            <i class="fas fa-phone"></i> Get Quote
           </button>
         </div>
       </div>
       <div class="hero-image">
-        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=2070&auto=format&fit=crop" alt="Elegant garment tailoring">
+        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=2070&auto=format&fit=crop" alt="Professional tailoring">
       </div>
     </div>
 
-    <h2 class="section-title">Featured Collections</h2>
-    <p class="section-sub">Discover our most popular pieces</p>
+    <!-- Stats Section -->
+    <div class="stats-section">
+      <div class="stat-item">
+        <div class="stat-number">12+</div>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">500+</div>
+        <p>Corporate Clients</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">50k+</div>
+        <p>Uniforms Delivered</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">24/7</div>
+        <p>Customer Support</p>
+      </div>
+    </div>
 
-    <div class="collection-grid">
-      <div class="collection-card">
-        <div class="card-img">
-          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1974&auto=format&fit=crop" alt="Executive suits">
-        </div>
-        <div class="card-content">
-          <span class="tag">Bespoke</span>
-          <h3>Executive Suits</h3>
-          <p>Hand-cut and stitched, perfect fit. Premium wool & linen blends.</p>
-        </div>
+    <h2 class="section-title">Why Choose Masgar</h2>
+    <p class="section-sub">Quality that speaks for itself</p>
+
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin: 40px 0;">
+      <div style="text-align: center; padding: 30px;">
+        <i class="fas fa-medal" style="font-size: 3rem; color: #b77f4b; margin-bottom: 20px;"></i>
+        <h3>Premium Quality</h3>
+        <p>Finest fabrics and expert craftsmanship in every piece.</p>
       </div>
-      <div class="collection-card">
-        <div class="card-img">
-          <img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?q=80&w=1974&auto=format&fit=crop" alt="Traditional dress">
-        </div>
-        <div class="card-content">
-          <span class="tag">Habesha Kemis</span>
-          <h3>Cultural Elegance</h3>
-          <p>Handwoven patterns, contemporary silhouettes for special occasions.</p>
-        </div>
+      <div style="text-align: center; padding: 30px;">
+        <i class="fas fa-clock" style="font-size: 3rem; color: #b77f4b; margin-bottom: 20px;"></i>
+        <h3>Fast Turnaround</h3>
+        <p>Bulk orders delivered within 7-14 business days.</p>
       </div>
-      <div class="collection-card">
-        <div class="card-img">
-          <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=1972&auto=format&fit=crop" alt="Linen collection">
-        </div>
-        <div class="card-content">
-          <span class="tag">Ready‑to‑wear</span>
-          <h3>Linen Collection</h3>
-          <p>Breathable, relaxed fit. Perfect for Addis afternoons.</p>
-        </div>
+      <div style="text-align: center; padding: 30px;">
+        <i class="fas fa-tag" style="font-size: 3rem; color: #b77f4b; margin-bottom: 20px;"></i>
+        <h3>Competitive Pricing</h3>
+        <p>Best value with volume discounts available.</p>
       </div>
     </div>
   </div>
 
   <!-- COLLECTION PAGE -->
   <div id="collection" class="page">
-    <h2 class="section-title" style="margin-top: 40px;">Our Complete Collection</h2>
+    <h2 class="section-title" style="margin-top: 40px;">Our Fashion Collection</h2>
     <p class="section-sub">Timeless pieces crafted with care</p>
 
-    <div class="collection-grid">
-      <div class="collection-card">
-        <div class="card-img">
-          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=2080&auto=format&fit=crop" alt="Men's suits">
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin: 30px 0 60px;">
+      <div style="background: white; border-radius: 30px; overflow: hidden; box-shadow: 0 12px 28px rgba(0,0,0,0.04);">
+        <div style="height: 300px;">
+          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=2080&auto=format&fit=crop" alt="Men's suits" style="width: 100%; height: 100%; object-fit: cover;">
         </div>
-        <div class="card-content">
-          <span class="tag">Men's Wear</span>
-          <h3>Classic Suits</h3>
+        <div style="padding: 28px;">
+          <span style="background: #f2ebe4; padding: 6px 14px; border-radius: 30px; font-weight: 600; color: #6e4f33;">Men's Wear</span>
+          <h3 style="font-size: 1.8rem; margin: 15px 0;">Classic Suits</h3>
           <p>Two-piece and three-piece suits, custom fitted.</p>
         </div>
       </div>
-      <div class="collection-card">
-        <div class="card-img">
-          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=2069&auto=format&fit=crop" alt="Women's dresses">
+      <div style="background: white; border-radius: 30px; overflow: hidden; box-shadow: 0 12px 28px rgba(0,0,0,0.04);">
+        <div style="height: 300px;">
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=2069&auto=format&fit=crop" alt="Women's dresses" style="width: 100%; height: 100%; object-fit: cover;">
         </div>
-        <div class="card-content">
-          <span class="tag">Women's Wear</span>
-          <h3>Evening Dresses</h3>
+        <div style="padding: 28px;">
+          <span style="background: #f2ebe4; padding: 6px 14px; border-radius: 30px; font-weight: 600; color: #6e4f33;">Women's Wear</span>
+          <h3 style="font-size: 1.8rem; margin: 15px 0;">Evening Dresses</h3>
           <p>Elegant designs for every occasion.</p>
         </div>
       </div>
-      <div class="collection-card">
-        <div class="card-img">
-          <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=2070&auto=format&fit=crop" alt="Traditional">
+      <div style="background: white; border-radius: 30px; overflow: hidden; box-shadow: 0 12px 28px rgba(0,0,0,0.04);">
+        <div style="height: 300px;">
+          <img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?q=80&w=1974&auto=format&fit=crop" alt="Traditional wear" style="width: 100%; height: 100%; object-fit: cover;">
         </div>
-        <div class="card-content">
-          <span class="tag">Traditional</span>
-          <h3>Cultural Wear</h3>
+        <div style="padding: 28px;">
+          <span style="background: #f2ebe4; padding: 6px 14px; border-radius: 30px; font-weight: 600; color: #6e4f33;">Traditional</span>
+          <h3 style="font-size: 1.8rem; margin: 15px 0;">Cultural Wear</h3>
           <p>Authentic Ethiopian designs with modern touches.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- UNIFORMS PAGE -->
+  <!-- UNIFORMS PAGE - ENHANCED WITH WORKER CATEGORIES -->
   <div id="uniforms" class="page">
-    <h2 class="section-title" style="margin-top: 40px;">Corporate & School Uniforms</h2>
-    <p class="section-sub">Professional uniforms for businesses, schools, and institutions</p>
+    <h2 class="section-title" style="margin-top: 40px;">Professional Work Uniforms</h2>
+    <p class="section-sub">Quality uniforms for every industry and profession</p>
 
-    <div class="uniforms-grid">
-      <div class="uniform-card">
+    <!-- Category Filter Buttons -->
+    <div class="uniform-categories">
+      <button class="category-btn active" onclick="filterUniforms('all')">All Uniforms</button>
+      <button class="category-btn" onclick="filterUniforms('corporate')">Corporate</button>
+      <button class="category-btn" onclick="filterUniforms('hospitality')">Hospitality</button>
+      <button class="category-btn" onclick="filterUniforms('security')">Security</button>
+      <button class="category-btn" onclick="filterUniforms('safety')">Safety Gear</button>
+      <button class="category-btn" onclick="filterUniforms('construction')">Construction</button>
+      <button class="category-btn" onclick="filterUniforms('industrial')">Industrial</button>
+    </div>
+
+    <!-- Uniforms Grid with All Categories -->
+    <div class="uniforms-grid" id="uniformsContainer">
+      <!-- Corporate Uniforms -->
+      <div class="uniform-card" data-category="corporate">
         <div class="uniform-img">
-          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=2080&auto=format&fit=crop" alt="Corporate uniform">
+          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=2080&auto=format&fit=crop" alt="Corporate Blazer">
+          <span class="category-badge">Corporate</span>
         </div>
         <div class="uniform-info">
-          <h4>Corporate Blazers</h4>
-          <p>Custom embroidered, premium fabric</p>
-          <div class="price">From 3,500 ETB</div>
+          <h4>Executive Blazer</h4>
+          <p>Premium wool blend with custom embroidery</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Embroidered</span>
+            <span><i class="fas fa-check"></i> Wrinkle-free</span>
+          </div>
+          <div class="price">3,500 ETB <button class="order-btn" onclick="alert('Order inquiry for Executive Blazer. Call +251941977777')">Inquire</button></div>
         </div>
       </div>
-      <div class="uniform-card">
+
+      <div class="uniform-card" data-category="corporate">
         <div class="uniform-img">
-          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1974&auto=format&fit=crop" alt="Hotel staff">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1974&auto=format&fit=crop" alt="Office Uniform">
+          <span class="category-badge">Corporate</span>
         </div>
         <div class="uniform-info">
-          <h4>Hotel & Restaurant</h4>
-          <p>Front desk, waitstaff, housekeeping</p>
-          <div class="price">From 1,800 ETB</div>
+          <h4>Office Wear Set</h4>
+          <p>Complete shirt and trouser/skirt set</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Breathable</span>
+            <span><i class="fas fa-check"></i> Custom Fit</span>
+          </div>
+          <div class="price">2,800 ETB <button class="order-btn" onclick="alert('Order inquiry for Office Wear Set. Call +251941977777')">Inquire</button></div>
         </div>
       </div>
-      <div class="uniform-card">
+
+      <!-- Hospitality Uniforms -->
+      <div class="uniform-card" data-category="hospitality">
         <div class="uniform-img">
-          <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=1972&auto=format&fit=crop" alt="Medical scrubs">
+          <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=1972&auto=format&fit=crop" alt="Waiter Uniform">
+          <span class="category-badge">Hospitality</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Waiter/Waitress Set</h4>
+          <p>Professional restaurant service attire</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Stain-resistant</span>
+            <span><i class="fas fa-check"></i> Easy-care</span>
+          </div>
+          <div class="price">1,950 ETB <button class="order-btn" onclick="alert('Order inquiry for Waiter Set. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <div class="uniform-card" data-category="hospitality">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?q=80&w=1974&auto=format&fit=crop" alt="Hotel Staff">
+          <span class="category-badge">Hospitality</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Hotel Front Desk</h4>
+          <p>Elegant reception and concierge uniforms</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Premium fabric</span>
+            <span><i class="fas fa-check"></i> Custom colors</span>
+          </div>
+          <div class="price">3,200 ETB <button class="order-btn" onclick="alert('Order inquiry for Hotel Uniform. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <div class="uniform-card" data-category="hospitality">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=2069&auto=format&fit=crop" alt="Chef Uniform">
+          <span class="category-badge">Hospitality</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Chef Coat & Apron</h4>
+          <p>Professional kitchen attire, heat-resistant</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Fire-retardant</span>
+            <span><i class="fas fa-check"></i> Double-stitched</span>
+          </div>
+          <div class="price">2,450 ETB <button class="order-btn" onclick="alert('Order inquiry for Chef Uniform. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <!-- Security Uniforms -->
+      <div class="uniform-card" data-category="security">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=2070&auto=format&fit=crop" alt="Security Guard">
+          <span class="category-badge">Security</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Security Guard Set</h4>
+          <p>Complete uniform with badge holders</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Durable</span>
+            <span><i class="fas fa-check"></i> Professional</span>
+          </div>
+          <div class="price">2,600 ETB <button class="order-btn" onclick="alert('Order inquiry for Security Uniform. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <div class="uniform-card" data-category="security">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1974&auto=format&fit=crop" alt="Security Supervisor">
+          <span class="category-badge">Security</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Supervisor Uniform</h4>
+          <p>Distinguished design for security leadership</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Epaulettes</span>
+            <span><i class="fas fa-check"></i> Premium</span>
+          </div>
+          <div class="price">3,100 ETB <button class="order-btn" onclick="alert('Order inquiry for Supervisor Uniform. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <!-- Safety Gear -->
+      <div class="uniform-card" data-category="safety">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=1972&auto=format&fit=crop" alt="Hi-Vis Vest">
+          <span class="category-badge">Safety</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Hi-Vis Safety Vest</h4>
+          <p>Class 2 reflective, ANSI compliant</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Reflective</span>
+            <span><i class="fas fa-check"></i> Breathable</span>
+          </div>
+          <div class="price">850 ETB <button class="order-btn" onclick="alert('Order inquiry for Safety Vest. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <div class="uniform-card" data-category="safety">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=2080&auto=format&fit=crop" alt="Safety Coverall">
+          <span class="category-badge">Safety</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Safety Coverall</h4>
+          <p>Full-body protection for hazardous work</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Flame-resistant</span>
+            <span><i class="fas fa-check"></i> Chemical-proof</span>
+          </div>
+          <div class="price">1,850 ETB <button class="order-btn" onclick="alert('Order inquiry for Safety Coverall. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <!-- Construction Uniforms -->
+      <div class="uniform-card" data-category="construction">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=2069&auto=format&fit=crop" alt="Construction Workwear">
+          <span class="category-badge">Construction</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Construction Set</h4>
+          <p>Durable pants and shirt with knee pads</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Reinforced</span>
+            <span><i class="fas fa-check"></i> Multi-pocket</span>
+          </div>
+          <div class="price">2,200 ETB <button class="order-btn" onclick="alert('Order inquiry for Construction Set. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <div class="uniform-card" data-category="construction">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=2070&auto=format&fit=crop" alt="Builder Uniform">
+          <span class="category-badge">Construction</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Builder's Overalls</h4>
+          <p>Heavy-duty denim with tool loops</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Heavy-duty</span>
+            <span><i class="fas fa-check"></i> Tool pockets</span>
+          </div>
+          <div class="price">1,950 ETB <button class="order-btn" onclick="alert('Order inquiry for Builder Overalls. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <!-- Industrial/Electrician -->
+      <div class="uniform-card" data-category="industrial">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=1972&auto=format&fit=crop" alt="Electrician Uniform">
+          <span class="category-badge">Industrial</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Electrician Set</h4>
+          <p>Arc-rated clothing with tool pockets</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Arc-rated</span>
+            <span><i class="fas fa-check"></i> Non-conductive</span>
+          </div>
+          <div class="price">2,750 ETB <button class="order-btn" onclick="alert('Order inquiry for Electrician Set. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <div class="uniform-card" data-category="industrial">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?q=80&w=1974&auto=format&fit=crop" alt="Driver Uniform">
+          <span class="category-badge">Industrial</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Driver Uniform</h4>
+          <p>Comfortable attire for professional drivers</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Breathable</span>
+            <span><i class="fas fa-check"></i> Easy-care</span>
+          </div>
+          <div class="price">1,650 ETB <button class="order-btn" onclick="alert('Order inquiry for Driver Uniform. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <div class="uniform-card" data-category="industrial">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1974&auto=format&fit=crop" alt="Mechanic Uniform">
+          <span class="category-badge">Industrial</span>
+        </div>
+        <div class="uniform-info">
+          <h4>Mechanic Coverall</h4>
+          <p>Oil-resistant fabric with reinforced knees</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Oil-resistant</span>
+            <span><i class="fas fa-check"></i> Durable</span>
+          </div>
+          <div class="price">2,100 ETB <button class="order-btn" onclick="alert('Order inquiry for Mechanic Coverall. Call +251941977777')">Inquire</button></div>
+        </div>
+      </div>
+
+      <!-- Medical -->
+      <div class="uniform-card" data-category="corporate">
+        <div class="uniform-img">
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=2069&auto=format&fit=crop" alt="Medical Scrubs">
+          <span class="category-badge">Medical</span>
         </div>
         <div class="uniform-info">
           <h4>Medical Scrubs</h4>
-          <p>Hospitals, clinics, dental offices</p>
-          <div class="price">From 1,200 ETB</div>
-        </div>
-      </div>
-      <div class="uniform-card">
-        <div class="uniform-img">
-          <img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?q=80&w=1974&auto=format&fit=crop" alt="School uniform">
-        </div>
-        <div class="uniform-info">
-          <h4>School Uniforms</h4>
-          <p>Complete sets for all grade levels</p>
-          <div class="price">From 950 ETB</div>
+          <p>Antimicrobial fabric, multiple pockets</p>
+          <div class="features">
+            <span><i class="fas fa-check"></i> Antimicrobial</span>
+            <span><i class="fas fa-check"></i> Fluid-resistant</span>
+          </div>
+          <div class="price">1,550 ETB <button class="order-btn" onclick="alert('Order inquiry for Medical Scrubs. Call +251941977777')">Inquire</button></div>
         </div>
       </div>
     </div>
 
-    <div style="background: #f5f0eb; padding: 40px; border-radius: 30px; margin: 40px 0;">
-      <h3 style="font-size: 1.8rem; margin-bottom: 20px;">Bulk Order Benefits</h3>
-      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;">
-        <div>
-          <i class="fas fa-tag" style="font-size: 2rem; color: #b77f4b; margin-bottom: 15px;"></i>
-          <h4>Volume Discounts</h4>
-          <p>10-30% off for orders over 50 pieces</p>
-        </div>
-        <div>
-          <i class="fas fa-pen" style="font-size: 2rem; color: #b77f4b; margin-bottom: 15px;"></i>
-          <h4>Custom Embroidery</h4>
-          <p>Free logo setup on bulk orders</p>
-        </div>
-        <div>
-          <i class="fas fa-truck" style="font-size: 2rem; color: #b77f4b; margin-bottom: 15px;"></i>
-          <h4>Free Delivery</h4>
-          <p>Within Addis Ababa for orders 100+ pieces</p>
-        </div>
-      </div>
+    <!-- Bulk Order CTA -->
+    <div style="background: linear-gradient(135deg, #1e1e1e, #2a2a2a); padding: 50px; border-radius: 30px; margin: 40px 0; color: white; text-align: center;">
+      <h2 style="color: white; font-size: 2.5rem; margin-bottom: 20px;">Bulk Orders Welcome!</h2>
+      <p style="font-size: 1.2rem; margin-bottom: 30px;">Special pricing for orders of 50+ uniforms. Custom embroidery and logo printing available.</p>
+      <button class="btn-primary" onclick="switchPage('contact')" style="background: #b77f4b; font-size: 1.1rem;">
+        <i class="fas fa-calculator"></i> Request Bulk Quote
+      </button>
     </div>
   </div>
 
@@ -659,27 +937,27 @@
     <h2 class="section-title" style="margin-top: 40px;">Bespoke Tailoring Services</h2>
     <p class="section-sub">Custom-made garments that fit perfectly</p>
 
-    <div class="tailoring-services">
-      <div class="service-item">
-        <i class="fas fa-user-tie"></i>
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin: 40px 0;">
+      <div style="background: white; padding: 30px; border-radius: 20px;">
+        <i class="fas fa-user-tie" style="font-size: 2.5rem; color: #b77f4b; margin-bottom: 20px;"></i>
         <h3>Men's Suits</h3>
         <p>Custom suits, blazers, trousers, and shirts. Choose from hundreds of fabrics.</p>
         <p style="margin-top: 15px;"><strong>Starting at 4,500 ETB</strong></p>
       </div>
-      <div class="service-item">
-        <i class="fas fa-female"></i>
+      <div style="background: white; padding: 30px; border-radius: 20px;">
+        <i class="fas fa-female" style="font-size: 2.5rem; color: #b77f4b; margin-bottom: 20px;"></i>
         <h3>Women's Dresses</h3>
         <p>Custom gowns, business attire, and traditional dresses.</p>
         <p style="margin-top: 15px;"><strong>Starting at 3,200 ETB</strong></p>
       </div>
-      <div class="service-item">
-        <i class="fas fa-cut"></i>
+      <div style="background: white; padding: 30px; border-radius: 20px;">
+        <i class="fas fa-cut" style="font-size: 2.5rem; color: #b77f4b; margin-bottom: 20px;"></i>
         <h3>Alterations</h3>
         <p>Hemming, resizing, and repairs. Same-week service available.</p>
         <p style="margin-top: 15px;"><strong>From 200 ETB</strong></p>
       </div>
-      <div class="service-item">
-        <i class="fas fa-gem"></i>
+      <div style="background: white; padding: 30px; border-radius: 20px;">
+        <i class="fas fa-gem" style="font-size: 2.5rem; color: #b77f4b; margin-bottom: 20px;"></i>
         <h3>Wedding Attire</h3>
         <p>Custom wedding gowns and groom's suits. Book 2-3 months in advance.</p>
         <p style="margin-top: 15px;"><strong>Consultation available</strong></p>
@@ -731,8 +1009,15 @@
           <input type="text" placeholder="Your Name" required>
           <input type="email" placeholder="Email Address" required>
           <input type="tel" placeholder="Phone Number">
+          <select>
+            <option>Select Interest</option>
+            <option>Corporate Uniforms</option>
+            <option>Workwear/Safety Gear</option>
+            <option>Custom Tailoring</option>
+            <option>Bulk Order Inquiry</option>
+          </select>
           <textarea rows="4" placeholder="How can we help you?"></textarea>
-          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+          <button type="submit">
             <i class="fas fa-paper-plane"></i> Send Message
           </button>
         </form>
@@ -769,15 +1054,12 @@
 <script>
   // Page switching functionality
   function switchPage(pageId) {
-    // Hide all pages
     document.querySelectorAll('.page').forEach(page => {
       page.classList.remove('active');
     });
     
-    // Show selected page
     document.getElementById(pageId).classList.add('active');
     
-    // Update active nav link
     document.querySelectorAll('.nav-link').forEach(link => {
       link.classList.remove('active');
       if (link.dataset.page === pageId) {
@@ -785,20 +1067,40 @@
       }
     });
     
-    // Scroll to top
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  // Add click handlers to navigation links
+  // Uniform filtering function
+  function filterUniforms(category) {
+    const cards = document.querySelectorAll('.uniform-card');
+    const buttons = document.querySelectorAll('.category-btn');
+    
+    buttons.forEach(btn => {
+      btn.classList.remove('active');
+      if (btn.textContent.toLowerCase().includes(category) || 
+          (category === 'all' && btn.textContent === 'All Uniforms')) {
+        btn.classList.add('active');
+      }
+    });
+    
+    cards.forEach(card => {
+      if (category === 'all' || card.dataset.category === category) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // Navigation click handlers
   document.querySelectorAll('.nav-link').forEach(link => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
-      const pageId = link.dataset.page;
-      switchPage(pageId);
+      switchPage(link.dataset.page);
     });
   });
 
-  // Handle footer links
+  // Footer links
   document.querySelectorAll('.footer-links a').forEach(link => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
@@ -814,7 +1116,7 @@
     });
   });
 
-  // Smooth scroll for anchor links
+  // Smooth scroll
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       const href = this.getAttribute('href');
